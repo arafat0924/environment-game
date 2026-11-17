@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="165" height="24" viewBox="0 0 165 24" role="img" aria-label="made with: JavaScript">
+<rect width="165" height="24" rx="12" fill="#ECEEF2"/>
+<path d="M79 0h74a12 12 0 0 1 12 12a12 12 0 0 1 -12 12h-74z" fill="#8A9A7B"/>
+<g font-family="Verdana,DejaVu Sans,Geneva,sans-serif" font-size="11" text-anchor="middle">
+<text x="39.5" y="16" fill="#5E6470">made with</text>
+<text x="122.0" y="16" fill="#F5F3EE" font-weight="bold">JavaScript</text>
+</g></svg>
